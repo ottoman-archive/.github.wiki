@@ -2,7 +2,7 @@ Author: Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026
 
 ## PART ONE: VISUAL CAPTURE SKILL FILES (V3-S Family)
 
-These operate at Stage 1 of the two-stage pipeline. They run on Google Gemini 3 Pro Preview at extreme visual-grounding settings (Temperature 0.2, Thinking Low, Top-P 0.15). Their purpose is pure script-to-Unicode conversion with zero semantic interpretation.
+These operate at Stage 1 of the two-stage pipeline. They run on Google Gemini 3 Pro Preview at extreme visual-grounding settings (Temperature 0.2, Media Resolution High, Thinking Low, Top-P 0.15). Their purpose is pure script-to-Unicode conversion with zero semantic interpretation.
 
 ---
 
