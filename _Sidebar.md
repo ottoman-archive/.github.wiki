@@ -1,3 +1,0 @@
-## Visual Capture
-
-[Placeholder]
