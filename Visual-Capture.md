@@ -6,12 +6,17 @@ These operate at Stage 1 of the two-stage pipeline. They run on Google Gemini 3 
 
 ---
 
-### 1. V3-S-Minimal (REFERENCED BUT NOT IN PROJECT)
+### 1. V3-S-Minimal (developed first for Ottoman Government Gazette Takvîm-i Vekâyi)
+
 
 - **Status:** Referenced as parent protocol by all V3-S-Newspaper versions and in multiple analysis JSONs. No standalone file present in project.
-- **Inferred scope:** Single-column/single-page Perso-Arabic script capture.
-- **Significance:** The foundational visual capture protocol. Its letter-shape tables (dot patterns → Unicode characters) and "camera metaphor" are inherited by all V3-S-Newspaper versions. The Leipzig B.or.290/01 experiment (Exp. 159) used V3-S-Minimal directly for a manuscript page.
+- **Scope:** Dual-column/single-page Perso-Arabic script capture.
+- **Significance:** The foundational visual capture protocol. Developed first for Ottoman Government Gazette Takvîm-i Vekâyi. Its letter-shape tables (dot patterns → Unicode characters) and "camera metaphor" are inherited by all V3-S-Newspaper versions. The Leipzig B.or.290/01 experiment (Exp. 159) used V3-S-Minimal directly for a manuscript page.
 - **Relationship:** Parent of V3-S-Newspaper family. Referenced as the visual capture protocol in all V3-T analysis JSONs.
+
+<p align="center">
+  <img src="https://github.com/ottoman-archive/.github/raw/main/images/V3-S_Minimal_Gemini_Image_06022026.png" width="1000" alt="Opening the Ottoman Archive — Generative Lives, January 4th 2026">
+</p>
 
 ---
 
