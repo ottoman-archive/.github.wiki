@@ -1,15 +1,15 @@
 Author: Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026
 
-## PART THREE: TRIAGE SKILL FILES (V3-Triage)
+## PART THREE: TRIAGE SKILL FILES (S0-Triage)
 
 Triage operates before the two-stage pipeline. It performs rapid visual reconnaissance to identify document type, genre, script, and hand, then recommends the appropriate V3-S + V3-T skill file pair. Critically, it performs NO transcription, transliteration, translation, or NER.
 
 ---
 
-### 14. V3-Triage v1.0
+### 14. S0-Triage v1.0
 
-**File:** `V3-Triage_V1_29012026.md`  
-**Name:** V3-Triage v1.0  
+**File:** `S0-Triage_V1_29012026.md`  
+**Name:** S0-Triage v1.0  
 **Date created:** January 29, 2026  
 **Created by:** Colin Greenstreet  
 **Tested:** Developed from the E.5035 processing experience, where triage correctly identified script, period, and a key figure without semantic processing. The E.5035 experience proved that pre-pipeline assessment adds significant value by routing documents to appropriate skill files before committing to full processing.
@@ -19,7 +19,7 @@ Provides a structured framework for rapid document assessment. Outputs: document
 
 **Relationship to other skill files:**
 - **No parent** — a distinct functional category
-- **Child:** V3-Triage v1.1
+- **Child:** S0-Triage v1.1
 - **Relationship to pipeline:** Routes documents to the appropriate V3-S → V3-T pair
 - **Routing table includes:** V3-T, V3-T-Newspaper, V3-T-C-Personal, V3-T-C17, V3-T-E-5035-Chronicle-Variant
 
@@ -31,7 +31,7 @@ Provides a structured framework for rapid document assessment. Outputs: document
 
 *May be applicable to (with argumentation):*
 
-V3-Triage's design scope is the **broadest** of any skill file in the project. It explicitly includes a six-row script identification table (nesih, ta'lîk, dîvânî, siyâkat, rik'a, sülüs) and provides visual identification criteria for each. Its genre typology covers historiographical, administrative/legal, literary, religious/scholarly, and correspondence genres. Its routing table directs to five different V3-T variants based on triage assessment.
+S0-Triage's design scope is the **broadest** of any skill file in the project. It explicitly includes a six-row script identification table (nesih, ta'lîk, dîvânî, siyâkat, rik'a, sülüs) and provides visual identification criteria for each. Its genre typology covers historiographical, administrative/legal, literary, religious/scholarly, and correspondence genres. Its routing table directs to five different V3-T variants based on triage assessment.
 
 The critical point is that V3-Triage performs **no transcription, transliteration, or translation**. It assesses visual and structural features only. This means its applicability is limited not by language or transliteration conventions but by the breadth of its **visual identification criteria**. The arguments:
 
@@ -39,23 +39,23 @@ The critical point is that V3-Triage performs **no transcription, transliteratio
 
 **Manuscript documents, all Ottoman periods:** The genre typology covers documents from early Ottoman through late Ottoman. The routing table includes V3-T-C17 (1500–1700) through V3-T-Newspaper (1908–1918). The constraint is that the routing table only includes skill files that exist in the project — documents requiring a skill file not yet created (e.g., siyâkat financial records) can be triaged and identified but cannot be routed to an appropriate downstream processor.
 
-**V3-Triage v1.0 does NOT handle printed documents.** This is the key scope limitation addressed in v1.1. Newspapers, printed gazettes, lithographic publications, and other printed matter are outside v1.0's design scope.
+**S0-Triage v1.0 does NOT handle printed documents.** This is the key scope limitation addressed in v1.1. Newspapers, printed gazettes, lithographic publications, and other printed matter are outside v1.0's design scope.
 
 ---
 
-### 15. V3-Triage v1.1
+### 15. S0-Triage v1.1
 
-**File:** `V3-Triage_V1_1_29012026.md`  
-**Name:** V3-Triage v1.1  
+**File:** `S0-Triage_V1_1_29012026.md`  
+**Name:** S0-Triage v1.1  
 **Date created:** January 29, 2026 (same day as v1.0)  
 **Created by:** Colin Greenstreet  
 **Tested:** Same-day revision expanding scope from manuscript-only to manuscript AND printed documents.
 
 **What the skill file does:**  
-Expands v1.0 by adding: printed document handling (distinguishes movable type, lithograph, and mixed printed+handwritten); newspaper genre category with sub-classification; layout analysis (text zone counting, rotation detection, column identification); artifact identification (seals, stamps, archival classification numbers, pencil annotations); production method as primary classification axis (manuscript vs. printed); İkrâr/Ṣorgu quick-reference detection checklist (5 visual markers, with 3+ indicating probable interrogation record).
+Expands v1.0 by adding: printed document handling (distinguishes movable type, lithograph, and mixed printed + handwritten); newspaper genre category with sub-classification; layout analysis (text zone counting, rotation detection, column identification); artifact identification (seals, stamps, archival classification numbers, pencil annotations); production method as primary classification axis (manuscript vs. printed); İkrâr/Ṣorgu quick-reference detection checklist (5 visual markers, with 3+ indicating probable interrogation record).
 
 **Relationship to other skill files:**
-- **Parent:** V3-Triage v1.0
+- **Parent:** S0-Triage v1.0
 - **Key expansion:** From manuscript-only to comprehensive coverage of both manuscript and printed Ottoman documents.
 - **Cross-pollination:** İkrâr/Ṣorgu detection markers derived from V3-T-E-5035-Chronicle-Variant v1.1 experience.
 
