@@ -1,5 +1,7 @@
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
+Validation: This wiki entry requires validation by Otoman Turkish scholars
+
 #  By Script Type
 
 This page catalogues the script types addressed by the Ottoman Turkish component of the **Opening the Ottoman Archive** initiative. Ottoman Turkish was written in multiple scripts across different administrative, literary, and confessional contexts. Each script presents distinct challenges for handwritten text recognition (HTR) and optical character recognition (OCR).
