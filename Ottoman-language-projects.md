@@ -8,6 +8,8 @@ Version history:
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
+---
+
 # Ottoman language projects
 
 The **Opening the Ottoman Archive** initiative spans six active language projects and one planned seventh. Each project operates as a separate Claude Project workspace with its own skill files and processing protocols, but they share a common two-stage pipeline architecture, a single GitHub repository, and cross-project methodology documentation.
