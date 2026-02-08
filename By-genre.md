@@ -49,7 +49,7 @@ The official organ of the Ottoman state, published from 1831. Content includes i
 
 **Distinctive features for HTR:** Absence of punctuation (unlike later newspapers). Formulaic openings and closings for decree texts. Ottoman dating (Hijri, with Rumi introduced later). Specialised NER categories including naval vessels, military units, and bureaucratic offices.
 
-**Initiative status:** Primary corpus. The base V3-T skill file was developed specifically for Takvîm-i Vekâyi (1831–1839), with issues 1, 181, and 185 partially processed. The first systematic scholarly transliteration of these issues. Ongoing processing of further issues planned.
+**Initiative status:** Primary corpus. The base V3-T skill file was developed specifically for Takvîm-i Vekâyi (1831–1839), with issues 1, 181, and 185 partially processed. Ongoing processing of further issues planned.
 
 **Skill file:** V3-T (core protocol)
 
