@@ -2,9 +2,9 @@
 
 **[Home](Home)**
 
-**[Project Introduction](Project-Introduction)**
+**[Project introduction](Project-Introduction)**
 
-**[Ottoman Language Projects](Ottoman-Language-Projects)**
+**[Ottoman language projects](Ottoman-Language-Projects)**
 
 ---
 
