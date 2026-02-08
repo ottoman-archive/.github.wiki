@@ -1,11 +1,12 @@
 # Metadata
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v2.0
+Version: v2.1
 
 Version history:
 - v1.0 (8 February 2026): Initial draft prepared in Claude Tech Stuff project. Literature-review structure; led with external initiatives.
 - v2.0 (8 February 2026): Major restructure. Repositioned to lead with initiative's own pipeline and skill files. External work cited as context. Added Sülüs as display script. Distinguished between existing/draft and planned skill files. Updated external initiative coverage with 2025 publications.
+- v2.1 (* February 2026): Minor additions and corrections.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
@@ -198,7 +199,7 @@ The following two script types are linguistically Ottoman Turkish but use non-Ar
 
 **Period:** 18th–early 20th century (associated with Armenian communities across the Ottoman Empire, especially Constantinople).
 
-**Initiative status: Planned.** The initiative's repository architecture includes a planned Armenian–Armeno-Turkish protocol. Early observations suggest that Claude has difficulties with Armenian Unicode rendering, which reinforces the need for the two-stage pipeline (Gemini for visual capture, Claude for semantic processing) rather than attempting single-stage processing. No dedicated protocols have been drafted yet.
+**Initiative status: Planned.** The initiative's repository architecture includes a planned Armenian–Armeno-Turkish protocol. Early observations suggest that Claude has difficulties with Armenian Unicode rendering, which reinforces the need for the two-stage pipeline (Gemini for visual capture, Claude for semantic processing) rather than attempting single-stage processing. No dedicated protocols have been drafted yet. Rxperimentation has been conducted in Gemini with successful visual capture and semantic processing.
 
 **Skill files:** Planned V3-T-Armenian-Armeno-Turkish protocol. Not yet drafted.
 
@@ -242,4 +243,4 @@ Script identification occurs at two points in the initiative's workflow:
 
 ---
 
-*Last updated: 8 February 2026 · v2.0*
+*Last updated: 8 February 2026 · v2.1*
