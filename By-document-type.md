@@ -142,9 +142,9 @@ The [S0-Triage](Document-reconnaissance) protocol uses document type as its **fi
 - [By genre](By-genre) — Classification by content type
 - [By script type](By-script-type) — Classification by writing system and calligraphic style
 - [Document reconnaissance](Document-reconnaissance) — The S0-Triage protocol for preliminary assessment
-- [Visual Capture](Visual-Capture) — Stage 1 processing protocols
-- [Semantic Processing](Semantic-Processing) — Stage 2 processing protocols
-- [Demonstration Skill Files](Demonstration-Skill-Files) — Published protocol examples
+- [Visual capture](Visual-Capture) — Stage 1 processing protocols
+- [Semantic processing](Semantic-Processing) — Stage 2 processing protocols
+- [Demonstration skill files](Demonstration-Skill-Files) — Published protocol examples
 
 ---
 
