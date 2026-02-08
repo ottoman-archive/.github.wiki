@@ -4,10 +4,12 @@ Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited b
 Version: v1.1
 
 Version history:
-- v1.1 (8 February 2026): Fixed broken SSRN shorthand URL for Broadwell, Patel & Tekgürler (2025); replaced with full SSRN URL and added DOI.
 - v1.0 (8 February 2026): Initial draft. Compiled from initiative research documents (Ottoman_HTR_OCR_Initiatives_Comprehensive_v1_0_02022026.md, Ottoman_HTR_Expert_Profiles_v1_1_02022026.docx) and web research.
+- v1.1 (8 February 2026): Fixed broken SSRN shorthand URL for Broadwell, Patel & Tekgürler (2025); replaced with full SSRN URL and added DOI.
 
 Validation: Links and claims require periodic verification as the field is evolving rapidly
+
+----
 
 # HTR/OCR landscape
 
