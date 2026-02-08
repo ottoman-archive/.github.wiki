@@ -1,4 +1,4 @@
-Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
+Author: Claude Opus 4.6 in Claude Ottoman Turkish Project and Claude Tech Stuff Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
 Validation: This wiki entry requires validation by Otoman Turkish scholars
 
@@ -172,18 +172,17 @@ The following two script types are linguistically Ottoman Turkish but use non-Ar
 | **Diacritical marks** | Generally present and positioned | Often displaced, merged, or omitted |
 | **Period** | c. 1729 onward (Ottoman printing) | Entire Ottoman period (14th–20th c.) |
 | **Scripts encountered** | Nesih only | Nesih, Nastaliq, Divani, Siyakat, Rik'a |
-| **Current HTR performance** | Best: 7.20% CER | Best: ~25% CER (Nesih only) |
 
 ---
 
 ## Further Reading
 
-- [Visual Capture](/ottoman-archive/wiki/Visual-Capture) — Stage 1 protocols for document image processing
-- [Semantic Processing](/ottoman-archive/wiki/Semantic-Processing) — Stage 2 protocols for transliteration and translation
-- [Demonstration Skill Files](/ottoman-archive/wiki/Demonstration-Skill-Files) — Published protocol examples
-- [By document type](/ottoman-archive/wiki/By-document-type) — Classification by administrative and literary genre
-- [By genre](/ottoman-archive/wiki/By-genre) — Classification by scholarly genre
+- [Visual Capture](https://github.com/ottoman-archive/.github/wiki/Visual-Capture) — Stage 1 protocols for document image processing
+- [Semantic Processing](https://github.com/ottoman-archive/.github/wiki/Semantic-Processing) — Stage 2 protocols for transliteration and translation
+- [Demonstration Skill Files](https://github.com/ottoman-archive/.github/wiki/Demonstration-Skill-Files) — Published protocol examples
+- [By document type](https://github.com/ottoman-archive/.github/wiki/By-document-type) — Classification by administrative and literary genre
+- [By genre](https://github.com/ottoman-archive/.github/wiki/By-genre) — Classification by scholarly genre
 
 ---
 
-*Last updated: 8 February 2026 · v1.1*
+*Last updated: 8 February 2026 · v1.2*
