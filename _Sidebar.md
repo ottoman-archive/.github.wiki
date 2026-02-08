@@ -29,14 +29,3 @@
 ---
 
 **[Demonstration Skill Files](Demonstration-Skill-Files)**
-<summary><strong>Pipeline</strong></summary>
-
-  * [Document Reconnaissance](Document-Reconnaissance)
-  * [Visual Capture](Visual-Capture)
-  * [Semantic Processing](Semantic-Processing)
-
-</details>
-
----
-
-**[Demonstration Skill Files](Demonstration-Skill-Files)**
