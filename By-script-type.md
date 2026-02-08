@@ -6,7 +6,7 @@ Version: v2.1
 Version history:
 - v1.0 (8 February 2026): Initial draft prepared in Claude Tech Stuff project. Literature-review structure; led with external initiatives.
 - v2.0 (8 February 2026): Major restructure. Repositioned to lead with initiative's own pipeline and skill files. External work cited as context. Added Sülüs as display script. Distinguished between existing/draft and planned skill files. Updated external initiative coverage with 2025 publications.
-- v2.1 (* February 2026): Minor additions and corrections.
+- v2.1 (8 February 2026): Minor additions and corrections.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
