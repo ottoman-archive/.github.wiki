@@ -16,7 +16,7 @@ Start with the [Project introduction](Project-introduction) for the methodology,
 **Pipeline** — how we process them:
 - [Document reconnaissance](Document-reconnaissance) · [Visual capture](Visual-Capture) · [Semantic processing](Semantic-Processing)
 
-See [Demonstration skill files](Demonstration-Skill-Files) for published examples.
+See [HTR/OCR landscape](HTR-OCR-landscape) for a survey of existing Ottoman HTR and OCR initiatives, or [Demonstration skill files](Demonstration-Skill-Files) for published examples.
 
 Contact me directly at **colin.greenstreet@gmail.com** for a copy of any skill file. I would be delighted to explore your manuscript or printed use case and to help redesign a skill file tailored to your own research purposes. What excites me is to see other researchers use and further develop these ideas and produce innovative research for the Commons.
 
