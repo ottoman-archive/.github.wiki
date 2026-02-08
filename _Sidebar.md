@@ -28,4 +28,4 @@
 
 ---
 
-**[Demonstration Skill Files](Demonstration-Skill-Files)**
+**[Demonstration skill files](Demonstration-Skill-Files)**
