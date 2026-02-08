@@ -1,16 +1,17 @@
 # Metadata
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.0
+Version: v1.1
 
 Version history:
 - v1.0 (8 February 2026): Initial draft.
+- v1.1 (8 February 2026): Minor edits.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
 # Project introduction
 
-The **Opening the Ottoman Archive** initiative develops AI-powered methodologies for processing historical documents from the late Ottoman Empire and its successor states. The work aims to make archival materials accessible to scholars who cannot read historical scripts — not by replacing specialist expertise, but by creating structured workflows that combine AI capabilities with scholarly judgement.
+The **Opening the Ottoman Archive** initiative develops large language model powered methodss for processing historical documents from the late Ottoman Empire and its successor states. The work aims to make archival materials accessible to scholars who cannot read historical scripts — not by replacing specialist expertise, but by creating structured workflows that combine large language model capabilities with scholarly judgement.
 
 This wiki documents the methodologies, skill files, and processing protocols developed by the initiative. It serves as both working documentation for the project's ongoing development and a reference for scholars interested in applying or adapting these methods.
 
@@ -28,7 +29,9 @@ Conventional OCR and HTR tools have made limited progress. Existing initiatives 
 
 ## The Two-Stage Pipeline
 
-The initiative's core methodological innovation is a **two-stage pipeline** that separates visual capture from semantic processing. This separation addresses a fundamental problem: when a single AI model is asked both to *see* what is on the page and to *understand* what it means, the semantic processing contaminates the visual capture — the model "reads" what it expects rather than what is actually written.
+The initiative's core methodological innovation is a **two-stage pipeline** that separates visual capture from semantic processing. This separation addresses a fundamental problem: when a single AI model is asked both to *see* what is on the page and to *understand* what it means, the semantic processing contaminates the visual capture — the model "reads" what it expects rather than what is actually written. 
+
+The initiative uses frontier commercial large language models, specifically **Gemini 3 Pro Preview** (launched November 18 2025), **Claude Opus 4.5**(launched November 24 2025) and now **Claude Opus 4.6** (launched February 6 2026).
 
 ### Stage 1: Visual Capture
 
@@ -112,4 +115,4 @@ The initiative's distinctive contribution remains the **separation of visual cap
 
 ---
 
-*Last updated: 8 February 2026 · v1.0*
+*Last updated: 8 February 2026 · v1.1*
