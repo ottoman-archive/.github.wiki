@@ -1,24 +1,31 @@
 # Metadata
-
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
 Version: v1.1
 
-Validation: This wiki entry requires validation by Ottoman Turkish scholars
+Version history:
+- v1.0 (8 February 2026): Initial draft.
+- v1.1 (8 February 2026): Updated triage protocol designation from V3-Triage to S0-Triage throughout. Updated metadata format. Removed named collaborators pending permission. Added note on genre taxonomy provenance. Corrected Diplomatic Note initiative status.
 
----
+Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
 # By Genre
 
 This page classifies Ottoman documents by their **content type and literary/administrative function** — what the text *does* and how it is structured rhetorically. Genre is distinct from [document type](By-document-type) (which addresses physical form) and [script type](By-script-type) (which addresses how the text was written). A chronicle (*târîh*) may survive as a manuscript folio, a printed book, or a newspaper extract. A personal letter may be written in Rik'a or Nesih. Genre determines the **semantic processing strategy** — the vocabulary register, formulaic structures, NER categories, and contextual knowledge that the Stage 2 protocol (Claude) requires.
 
-For the HTR pipeline, genre identification happens at two points: provisionally during [V3-Triage](Document-reconnaissance) (through visual markers alone, without reading content), and definitively during Stage 2 semantic processing when the text itself confirms or revises the triage assessment. Each genre that the initiative processes has — or is planned to have — a dedicated skill file variant optimised for its register, structure, and reference needs.
+For the HTR pipeline, genre identification happens at two points: provisionally during [S0-Triage](Document-reconnaissance) (through visual markers alone, without reading content), and definitively during Stage 2 semantic processing when the text itself confirms or revises the triage assessment. Each genre that the initiative processes has — or is planned to have — a dedicated skill file variant optimised for its register, structure, and reference needs.
+
+---
+
+## A Note on Genre Taxonomy
+
+The genre classification used in this wiki and in the initiative's S0-Triage protocol is a **practical HTR processing taxonomy** developed for pipeline decision-making. It does not map directly onto established Ottoman diplomatic taxonomies (such as Kütükoğlu's classification of official documents by administrative function) or onto literary-critical genre categories used in Ottoman literary studies. The families below are organised by what matters for selecting the correct skill file — register, formulaic structure, NER requirements — rather than by Ottoman administrative or literary convention. Scholars may find that documents they would classify differently under diplomatic or literary frameworks fall into the same processing family here, or vice versa.
 
 ---
 
 ## Genre Families
 
-The V3-Triage protocol organises Ottoman genres into seven families. The table below summarises these; detailed descriptions and initiative status follow.
+The S0-Triage protocol organises Ottoman genres into seven families. The table below summarises these; detailed descriptions and initiative status follow.
 
 | Family | Genres | Typical Document Types | Skill File Coverage |
 |--------|--------|----------------------|-------------------|
@@ -42,7 +49,7 @@ The official organ of the Ottoman state, published from 1831. Content includes i
 
 **Distinctive features for HTR:** Absence of punctuation (unlike later newspapers). Formulaic openings and closings for decree texts. Ottoman dating (Hijri, with Rumi introduced later). Specialised NER categories including naval vessels, military units, and bureaucratic offices.
 
-**Initiative status:** Primary corpus. The base V3-T skill file was developed specifically for Takvîm-i Vekâyi issues 1–5 (1831). The first systematic scholarly transliteration of these issues. Ongoing processing of further issues through 1839.
+**Initiative status:** Primary corpus. The base V3-T skill file was developed specifically for Takvîm-i Vekâyi (1831–1839), with issues 1, 181, and 185 partially processed. The first systematic scholarly transliteration of these issues. Ongoing processing of further issues planned.
 
 **Skill file:** V3-T (core protocol)
 
@@ -164,7 +171,7 @@ Systematically organised administrative records in tabular format: tax surveys (
 
 Records relating to the Ottoman navy: ship inventories, port records, and maritime administrative documents. Characterised by ship names, port references, and nautical terminology patterns. The Leipzig B. or. 290.01 analysis (a 17th-century Dîvân-ı Hümâyûn document) contained substantial maritime commercial terminology including customs duties (*gümrük*), trade goods (*metâ'*), and port references (*iskele*).
 
-**Initiative status:** Maritime terminology is handled within the V3-T-C17 skill file. Colin's broader research programme in 17th-century maritime history makes this a natural area for future dedicated development.
+**Initiative status:** Maritime terminology is handled within the V3-T-C17 skill file. The initiative lead's broader research programme in 17th-century maritime history makes this a natural area for future dedicated development.
 
 ---
 
@@ -238,13 +245,13 @@ Private correspondence characterised by informal layout, personal address, emoti
 
 Formal communications between sovereigns or states, characterised by elaborate protocol, royal titles, and highly structured format.
 
-**Initiative status:** Not yet processed as a standalone genre, though we are in discussion with an Ottoman Turkish scholar about examining with early 16th-century diplomatic correspondence.
+**Initiative status:** Not yet processed as a standalone genre, though we are in discussion with an Ottoman Turkish scholar about examining early 16th-century diplomatic correspondence.
 
 ---
 
 ## Hybrid Genres
 
-Ottoman documents frequently combine features of multiple genres. The V3-Triage protocol instructs the operator to note all applicable genres when hybrid features are detected. Known hybrids encountered in initiative work include:
+Ottoman documents frequently combine features of multiple genres. The S0-Triage protocol instructs the operator to note all applicable genres when hybrid features are detected. Known hybrids encountered in initiative work include:
 
 - **İkrâr + Gazavâtnâme:** Interrogation record containing campaign testimony (E.5035)
 - **Târîh + Tercüme-i Hâl:** Chronicle with embedded biographical notices (common in Ottoman historiography; the Şanizade Tarihi contains examples)
@@ -260,13 +267,13 @@ The initiative's skill file family reflects genre boundaries:
 
 | Skill File | Primary Genre(s) | Status |
 |-----------|------------------|--------|
-| V3-T | Official gazette (Takvîm-i Vekâyi) | Published |
-| V3-T-Newspaper | News/political newspaper (Constitutional era) | Published |
-| V3-T-E-5035-Chronicle-Variant | Chronicle, campaign narrative, interrogation record | Published |
-| V3-T-C | Administrative correspondence | Published |
-| V3-T-C-Personal | Personal correspondence | Published |
-| V3-T-C17 | Classical imperial documents (fermans, berats) | Published |
-| V3-T-Quranic | Quranic text | Published |
+| V3-T | Official gazette (Takvîm-i Vekâyi) | Draft, in use |
+| V3-T-Newspaper | News/political newspaper (Constitutional era) | Draft, in use |
+| V3-T-E-5035-Chronicle-Variant | Chronicle, campaign narrative, interrogation record | Draft, in use |
+| V3-T-C | Administrative correspondence | Draft, in use |
+| V3-T-C-Personal | Personal correspondence | Draft, in use |
+| V3-T-C17 | Classical imperial documents (fermans, berats) | Draft, in use |
+| V3-T-Quranic | Quranic text | Draft |
 | V3-T-Register | Survey/register (*defter*) | Planned |
 | V3-T-Literary | Poetry, prose fiction | Planned |
 | V3-T-Sicil | Court records | Planned |
@@ -279,7 +286,7 @@ Each skill file inherits the core V3-T transliteration conventions, three-layer 
 
 - [By document type](By-document-type) — Classification by physical form and production method
 - [By script type](By-script-type) — Classification by writing system and calligraphic style
-- [Document reconnaissance](Document-reconnaissance) — The V3-Triage protocol for preliminary assessment
+- [Document reconnaissance](Document-reconnaissance) — The S0-Triage protocol for preliminary assessment
 - [Semantic Processing](Semantic-Processing) — Stage 2 processing protocols where genre-specific handling occurs
 - [Demonstration Skill Files](Demonstration-Skill-Files) — Published protocol examples
 
