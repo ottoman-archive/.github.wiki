@@ -1,4 +1,4 @@
-Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
+Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
 
 ## PART THREE: TRIAGE SKILL FILES (S0-Triage)
 
