@@ -9,6 +9,8 @@ Version history:
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
+---
+
 # By Genre
 
 This page classifies Ottoman documents by their **content type and literary/administrative function** — what the text *does* and how it is structured rhetorically. Genre is distinct from [document type](By-document-type) (which addresses physical form) and [script type](By-script-type) (which addresses how the text was written). A chronicle (*târîh*) may survive as a manuscript folio, a printed book, or a newspaper extract. A personal letter may be written in Rik'a or Nesih. Genre determines the **semantic processing strategy** — the vocabulary register, formulaic structures, NER categories, and contextual knowledge that the Stage 2 protocol (Claude) requires.
