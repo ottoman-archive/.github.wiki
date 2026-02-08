@@ -1,12 +1,23 @@
-Author: Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026
+# Metadata
+Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
 
-## STAGE TWO: SEMANTIC PROCESSING SKILL FILES (V3-T Family)
+Version: v1.1
 
-These operate at Stage 2 of the two-stage pipeline. They run on Anthropic Claude at higher-creativity settings (Temperature ~1.0, Thinking High, Top-P 0.95). Their purpose is transliteration, translation, Named Entity Recognition, and contextual analysis. All inherit a common three-layer output structure: diplomatic transliteration → literal English → modernized English.
+Version history:
+- v1.0 (4 February 2026): Initial draft.
+- v1.1 (8 February 2026): Minor formatting edits.
+
+Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
 ---
 
-### 5. V3-T (Base Protocol)
+# Stage two: Semantic processing skill files (V3-T)
+
+These operate at Stage 2 of the two-stage pipeline. They run on Anthropic Claude (either Opus 4.5 or Opus 4.6) at higher-creativity settings (Temperature ~1.0, Thinking High, Top-P 0.95). Their purpose is transliteration, translation, Named Entity Recognition, and contextual analysis. All inherit a common three-layer output structure: diplomatic transliteration → literal English → modernized English.
+
+---
+
+## V3-T (Base Protocol)
 
 **File:** `HTR_V3-T_Transliteration_Translation.md`  
 **Name:** V3-T v1.0  
@@ -25,7 +36,7 @@ The foundation of the entire V3-T family. Defines the role ("Ottoman Turkish Phi
 
 ---
 
-### 6. V3-T-C (Correspondence)
+## V3-T-C (Correspondence)
 
 **File:** `HTR_V3-T-Correspondence_Transliteration_Translation.md`  
 **Name:** V3-T-C v1.0  
@@ -43,7 +54,7 @@ Adapts V3-T for late Ottoman bureaucratic correspondence (c. 1850–1922). Adds:
 
 ---
 
-### 7. V3-T-C-Personal (Personal Correspondence)
+## V3-T-C-Personal (Personal Correspondence)
 
 **File:** `HTR_V3-T-C-Personal_Transliteration_Translation.md`  
 **Name:** V3-T-C-Personal v1.0  
@@ -61,7 +72,7 @@ Adapts V3-T-C for personal and family correspondence (c. 1850–1922). Major dep
 
 ---
 
-### 8. V3-T-C17 (Classical Ottoman, c. 1500–1700)
+## V3-T-C17 (Classical Ottoman, c. 1500–1700)
 
 **File:** `HTR_V3-T-C17_Transliteration_Translation.md`  
 **Name:** V3-T-C17 v1.0  
@@ -80,7 +91,7 @@ Adapts V3-T-C backward in time for classical Ottoman imperial documents (c. 1500
 
 ---
 
-### 9. V3-T-Newspaper v1.0
+## V3-T-Newspaper v1.0
 
 **File:** `V3-T-Newspaper_Skill_File.md`  
 **Name:** V3-T-Newspaper v1.0  
@@ -98,7 +109,7 @@ Extends V3-T for Ottoman political journalism of the Second Constitutional Perio
 
 ---
 
-### 10. V3-T-Newspaper v1.1
+## V3-T-Newspaper v1.1
 
 **File:** `V3-T-Newspaper_Skill_File_v1_1.md`  
 **Name:** V3-T-Newspaper v1.1  
@@ -115,7 +126,7 @@ Addresses UTF-8 mojibake corruption that affected the v1.0 file in Claude Projec
 
 ---
 
-### 11. V3-T-E-5035-Chronicle-Variant v1.0
+## V3-T-E-5035-Chronicle-Variant v1.0
 
 **File:** `V3-T-E-5035-Chronicle-Variant.md`  
 **Name:** V3-T-E-5035-Chronicle-Variant v1.0  
@@ -134,7 +145,7 @@ Adapts V3-T for chronicle/historiographical manuscripts. Key additions: role as 
 
 ---
 
-### 12. V3-T-E-5035-Chronicle-Variant v1.1
+## V3-T-E-5035-Chronicle-Variant v1.1
 
 **File:** `V3-T-E-5035-Chronicle-Variant_V1_1_29012026.md`  
 **Name:** V3-T-E-5035-Chronicle-Variant v1.1  
@@ -152,7 +163,7 @@ Adds İkrâr/Ṣorgu (interrogation record) as an explicit genre category after 
 
 ---
 
-### 13. V3-T-Quranic
+## V3-T-Quranic
 
 **File:** `V3-T-Quranic_Semantic_Processing.md`  
 **Name:** V3-T-Quranic v1.0  
@@ -170,3 +181,5 @@ A standalone variant for Quranic Arabic text — the only V3-T skill file not sp
 - **Use case:** Activated when Ottoman manuscripts or documents contain embedded Quranic passages that require Arabic rather than Ottoman Turkish phonological treatment.
 
 ---
+
+*Last updated: 8 February 2026 · v1.1*
