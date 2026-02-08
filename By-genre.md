@@ -2,7 +2,7 @@
 
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.0
+Version: v1.1
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
@@ -238,7 +238,7 @@ Private correspondence characterised by informal layout, personal address, emoti
 
 Formal communications between sovereigns or states, characterised by elaborate protocol, royal titles, and highly structured format.
 
-**Initiative status:** Not yet processed as a standalone genre, though the Prince Korkud correspondence project (planned with Dr. Nabil al-Tikriti) will engage with early 16th-century diplomatic correspondence.
+**Initiative status:** Not yet processed as a standalone genre, though we are in discussion with an Ottoman Turkish scholar about examining with early 16th-century diplomatic correspondence.
 
 ---
 
@@ -285,4 +285,4 @@ Each skill file inherits the core V3-T transliteration conventions, three-layer 
 
 ---
 
-*Last updated: 8 February 2026 · v1.0*
+*Last updated: 8 February 2026 · v1.1*
