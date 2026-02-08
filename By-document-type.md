@@ -9,6 +9,8 @@ Version history:
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
+---
+
 # By Document Type
 
 This page classifies documents by their **physical form and production method** — what a researcher encounters materially when they open an archival box or navigate a digital collection. Document type is distinct from [genre](By-genre) (which addresses content) and [script type](By-script-type) (which addresses how the text was written or set). A single document type can contain multiple genres: a manuscript folio might carry a chronicle, a legal opinion, or a poem. Conversely, a single genre can appear across document types: official correspondence survives as loose letters, bound register copies, and newspaper reprints.
