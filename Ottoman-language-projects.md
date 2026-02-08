@@ -1,12 +1,17 @@
-# Metadata
+<details>
+<summary><strong>Metadata</strong></summary>
+
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.0
+Version: v1.1
 
 Version history:
-- v1.0 (8 February 2026): Initial draft.
+- v1.0 (8 February 2026): Initial draft
+- v1.1 (8 February 2026): Added collapsing metadata feature
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
+
+</details>
 
 ---
 
@@ -186,4 +191,4 @@ The rest of this wiki documents the Ottoman Turkish project in detail. The secti
 
 ---
 
-*Last updated: 8 February 2026 · v1.0*
+*Last updated: 8 February 2026 · v1.1*
