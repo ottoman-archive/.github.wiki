@@ -1,8 +1,21 @@
+# Metadata
 Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
+
+Version: v1.1
+
+Version history:
+- v1.0 (4 February 2026): Initial draft.
+- v1.1 (8 February 2026): Added choice of frontier commercial models; added note on Claude Project use.
+
+Validation: This wiki entry requires validation by Ottoman Turkish scholars
+
+---
 
 ## OPTIONAL: TRIAGE SKILL FILES (S0-Triage)
 
-Triage operates before the two-stage pipeline. It performs rapid visual reconnaissance to identify document type, genre, script, and hand, then recommends the appropriate V3-S + V3-T skill file pair. Critically, it performs NO transcription, transliteration, translation, or NER.
+We have developed an optional Triage step, which operates before the two-stage pipeline. This is helpful for documents of unknown provenance, without metadata identifying their script, period, genre, or document type. The Triage step performs rapid visual reconnaissance to identify document type, genre, script, and hand, then recommends the appropriate V3-S + V3-T skill file pair. Critically, it performs NO transcription, transliteration, translation, or NER.
+
+We choose to conduct the Triage using Claude at normal settings (Temperature = 1; Thinking = High; Top-P = 0.95) within a Claude Project dedicated to that document (on the assumption that it is one of a series of documents). Claude Projects can store project files, memories and specific instructions, which provides advantages when processing documents from a continuous series. The visual capture file produced by the chosen V3-S file is then semantically processed in the same Claude Project.
 
 ---
 
@@ -80,3 +93,5 @@ V3-Triage v1.1 has the broadest design scope of any skill file in the project. I
 **Period scope:** Implicitly the full Ottoman period, as the genre typology spans from early Ottoman chancery through late Ottoman journalism. Post-1928 Latin-script Turkish documents are acknowledged (as a production method category) but fall outside the Perso-Arabic script focus of the HTR project.
 
 ---
+
+*Last updated: 8 February 2026 · v1.1*
