@@ -10,6 +10,8 @@ Version history:
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
+---
+
 # By Script Type
 
 This page catalogues the script types addressed by the Ottoman Turkish component of the **Opening the Ottoman Archive** initiative. Ottoman Turkish was written in multiple scripts across different administrative, literary, and confessional contexts. Each script presents distinct challenges for handwritten text recognition (HTR) and optical character recognition (OCR), and each requires different handling within the initiative's two-stage pipeline.
