@@ -1,18 +1,19 @@
 # Metadata
-
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.0
+Version: v1.1
+
+Version history:
+- v1.0 (8 February 2026): Initial draft.
+- v1.1 (8 February 2026): Updated triage protocol designation from V3-Triage to S0-Triage throughout. Updated metadata format.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
-
----
 
 # By Document Type
 
 This page classifies documents by their **physical form and production method** — what a researcher encounters materially when they open an archival box or navigate a digital collection. Document type is distinct from [genre](By-genre) (which addresses content) and [script type](By-script-type) (which addresses how the text was written or set). A single document type can contain multiple genres: a manuscript folio might carry a chronicle, a legal opinion, or a poem. Conversely, a single genre can appear across document types: official correspondence survives as loose letters, bound register copies, and newspaper reprints.
 
-For the HTR pipeline, document type matters because it determines **visual capture strategy** — the structural features, layout patterns, and physical challenges that the Stage 1 protocol (Gemini) must handle before semantic processing (Claude) begins. The [V3-Triage](Document-reconnaissance) protocol uses document type as its primary classification step.
+For the HTR pipeline, document type matters because it determines **visual capture strategy** — the structural features, layout patterns, and physical challenges that the Stage 1 protocol (Gemini) must handle before semantic processing (Claude) begins. The [S0-Triage](https://github.com/ottoman-archive/.github/wiki/Document-reconnaissance) protocol uses document type as its primary classification step.
 
 ---
 
@@ -31,7 +32,7 @@ The most fundamental distinction for HTR processing is how the text was produced
 
 ## Document Type Classification
 
-The following types are those encountered in the initiative's current and planned work. The classification follows the V3-Triage protocol's typology, which assesses physical and administrative nature through visual inspection alone.
+The following types are those encountered in the initiative's current and planned work. The classification follows the S0-Triage protocol's typology, which assesses physical and administrative nature through visual inspection alone.
 
 ### Manuscript Folio
 
@@ -47,7 +48,7 @@ Part of a bound codex (a *kitâb* or *mecmû'a*). Visual indicators include cons
 
 Imperial and administrative documents identifiable by formal apparatus: the *tuğra* (sultan's cipher) on decrees, seal impressions, formal heading structures, and wide margins. This type encompasses *fermâns* (imperial edicts), *berâts* (letters of appointment), *hükms* (judicial commands), and *nâme-i hümâyûns* (imperial letters). The physical form is typically a single sheet or scroll, often of high-quality paper, with calligraphic execution appropriate to the document's authority.
 
-**HTR challenges:** Divani and Celi Divani scripts — used deliberately for their resistance to forgery — present extreme difficulties for automated recognition. Tuğra identification is a visual task only (the V3-Triage protocol flags these but does not attempt to read them). Seal impressions may obscure text.
+**HTR challenges:** Divani and Celi Divani scripts — used deliberately for their resistance to forgery — present extreme difficulties for automated recognition. The S0-Triage protocol flags tuğra identification as a visual task only (it does not attempt to read them). Seal impressions may obscure text.
 
 **Initiative status:** The V3-T-C17 skill file (Classical Ottoman Imperial Documents) is designed for this type, covering the period c. 1500–1700. The Leipzig B. or. 290.01 analysis processed a 17th-century document of this class.
 
@@ -79,7 +80,7 @@ Pages from bound administrative volumes (*defter*) characterised by tabular layo
 
 Printed periodicals with mastheads, multiple columns, issue numbering, and (in later periods) advertisements. The initiative distinguishes between two sub-types:
 
-**Official gazette (*Takvîm-i Vekâyi* / *Cerîde-i Resmiye*):** Government-published organs containing decrees, appointments, imperial itineraries, and official announcements. The Takvîm-i Vekâyi (from 1831) is the initiative's primary corpus, with issues 1–5 fully processed and further issues planned. Layout is relatively formal with consistent column structure. Printed in Nesih type.
+**Official gazette (*Takvîm-i Vekâyi* / *Cerîde-i Resmiye*):** Government-published organs containing decrees, appointments, imperial itineraries, and official announcements. The Takvîm-i Vekâyi (from 1831) is the initiative's primary corpus, with issues 1, 181, and 185 partially processed and further issues planned. Layout is relatively formal with consistent column structure. Printed in Nesih type.
 
 **News and political newspapers:** Independent or party-affiliated press, proliferating after the Tanzimat (1839) and especially during the Second Constitutional Period (1908–1918). The initiative's V3-T-Newspaper skill file was developed for the Tanin newspaper and adapted for the Peyâm. These publications feature political commentary, editorial voice shifts, constitutional article citations, and triple-calendar dating (Hijri/Rumi/Gregorian).
 
@@ -113,7 +114,7 @@ Documents where geographic features dominate, with text labels scattered across 
 
 Documents combining multiple types on a single page — for example, a printed form with handwritten entries, a manuscript page with a pasted newspaper clipping, or an official document with later archival annotations in a different script and language. Mixed documents are common in 19th- and 20th-century bureaucratic contexts.
 
-**HTR challenges:** Each layer requires separate processing with potentially different skill files. The V3-Triage protocol flags mixed documents and recommends processing each component separately.
+**HTR challenges:** Each layer requires separate processing with potentially different skill files. The S0-Triage protocol flags mixed documents and recommends processing each component separately.
 
 **Initiative status:** Encountered frequently in practice. The Letter 1904 analysis (İSAM HHR 164a) features a printed letterhead with a handwritten body — a common mixed type that the V3-T-C skill file handles by processing each zone independently.
 
@@ -132,7 +133,7 @@ Document type intersects with but does not determine [genre](By-genre) or [scrip
 | Newspaper/gazette | Official gazette, political journalism, literary serialisation | Nesih (printed) |
 | Map/chart | Military, administrative, nautical | Various (label-level) |
 
-The [V3-Triage](Document-reconnaissance) protocol uses document type as its **first** classification step, before assessing genre, script, or quality — because production method and physical form determine which visual capture strategy to apply.
+The [S0-Triage](Document-reconnaissance) protocol uses document type as its **first** classification step, before assessing genre, script, or quality — because production method and physical form determine which visual capture strategy to apply.
 
 ---
 
@@ -140,11 +141,11 @@ The [V3-Triage](Document-reconnaissance) protocol uses document type as its **fi
 
 - [By genre](By-genre) — Classification by content type
 - [By script type](By-script-type) — Classification by writing system and calligraphic style
-- [Document reconnaissance](Document-reconnaissance) — The V3-Triage protocol for preliminary assessment
+- [Document reconnaissance](Document-reconnaissance) — The S0-Triage protocol for preliminary assessment
 - [Visual Capture](Visual-Capture) — Stage 1 processing protocols
 - [Semantic Processing](Semantic-Processing) — Stage 2 processing protocols
 - [Demonstration Skill Files](Demonstration-Skill-Files) — Published protocol examples
 
 ---
 
-*Last updated: 8 February 2026 · v1.0*
+*Last updated: 8 February 2026 · v1.1*
