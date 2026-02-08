@@ -1,6 +1,6 @@
 Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
 
-## TRIAGE SKILL FILES (S0-Triage)
+## OPTIONAL: TRIAGE SKILL FILES (S0-Triage)
 
 Triage operates before the two-stage pipeline. It performs rapid visual reconnaissance to identify document type, genre, script, and hand, then recommends the appropriate V3-S + V3-T skill file pair. Critically, it performs NO transcription, transliteration, translation, or NER.
 
