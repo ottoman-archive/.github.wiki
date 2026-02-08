@@ -5,13 +5,13 @@ Version: v1.1
 
 Version history:
 - v1.0 (4 February 2026): Initial draft.
-- v1.1 (8 February 2026): Added choice of frontier commercial models; added note on Claude Project use.
+- v1.1 (8 February 2026): Specified use of frontier commercial models; added note on Claude Project use; removed prefatory skill file numbering.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
 ---
 
-## OPTIONAL: TRIAGE SKILL FILES (S0-Triage)
+# Optional: Triage skill files (S0-Triage)
 
 We have developed an optional Triage step, which operates before the two-stage pipeline. This is helpful for documents of unknown provenance, without metadata identifying their script, period, genre, or document type. The Triage step performs rapid visual reconnaissance to identify document type, genre, script, and hand, then recommends the appropriate V3-S + V3-T skill file pair. Critically, it performs NO transcription, transliteration, translation, or NER.
 
@@ -19,7 +19,7 @@ We choose to conduct the Triage using Claude at normal settings (Temperature = 1
 
 ---
 
-### 14. S0-Triage v1.0
+## S0-Triage v1.0
 
 **File:** `S0-Triage_V1_29012026.md`  
 **Name:** S0-Triage v1.0  
@@ -56,7 +56,7 @@ The critical point is that V3-Triage performs **no transcription, transliteratio
 
 ---
 
-### 15. S0-Triage v1.1
+## S0-Triage v1.1
 
 **File:** `S0-Triage_V1_1_29012026.md`  
 **Name:** S0-Triage v1.1  
