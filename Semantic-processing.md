@@ -1,6 +1,6 @@
 Author: Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026
 
-## PART TWO: SEMANTIC PROCESSING SKILL FILES (V3-T Family)
+## STAGE TWO: SEMANTIC PROCESSING SKILL FILES (V3-T Family)
 
 These operate at Stage 2 of the two-stage pipeline. They run on Anthropic Claude at higher-creativity settings (Temperature ~1.0, Thinking High, Top-P 0.95). Their purpose is transliteration, translation, Named Entity Recognition, and contextual analysis. All inherit a common three-layer output structure: diplomatic transliteration → literal English → modernized English.
 
