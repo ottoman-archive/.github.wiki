@@ -1,5 +1,7 @@
 #### ✦ Navigation
 
+---
+
 **[Home](Home)**
 
 **[Project introduction](Project-Introduction)**
