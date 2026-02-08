@@ -21,8 +21,8 @@
 <summary><strong>Pipeline</strong></summary>
 
   * [Document reconnaissance](Document-reconnaissance)
-  * [Visual Capture](Visual-Capture)
-  * [Semantic Processing](Semantic-Processing)
+  * [Visual capture](Visual-Capture)
+  * [Semantic processing](Semantic-Processing)
 
 </details>
 
