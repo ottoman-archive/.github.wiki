@@ -23,7 +23,7 @@ For the HTR pipeline, script type primarily affects **Stage 1 (Visual Capture)**
 
 | Script | Direction | Medium | Primary Period | Typical Genres | Initiative Status |
 |--------|-----------|--------|----------------|----------------|-------------------|
-| **Nesih (Naskh)** — printed | RTL | Letterpress / lithograph | c. 1729–1928 | Newspapers, books, official gazettes | **Active processing** — primary focus |
+| **Nesih (Naskh)** — printed | RTL | Letterpress / lithograph | c. 1729–1928 | Newspapers, books, official gazettes | **Active processing** |
 | **Nesih (Naskh)** — handwritten | RTL | Manuscript | 14th–20th c. | Correspondence, chronicles, court records | **Active processing** |
 | **Rik'a (Rık'a)** | RTL | Manuscript | 19th–20th c. | Correspondence, bureaucratic notes | **Active processing** |
 | **Nastaliq (Ta'lîk)** | RTL | Manuscript | 15th–19th c. | Persian-influenced literary and diplomatic texts | **Not yet tested** |
