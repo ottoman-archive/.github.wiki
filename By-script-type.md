@@ -71,7 +71,7 @@ The first seven script types below all use the Perso-Arabic writing system (righ
 
 **Period:** c. 1729–1928 (end of Ottoman Arabic-script usage in Turkey).
 
-**Initiative status: Active processing — primary corpus.** Printed Nesih is the most extensively developed area of the initiative's work. The base V3-T skill file was developed specifically for the Takvîm-i Vekâyi (1831 - 1839, with issues 1, 181 and 185 partially processed. The V3-T-Newspaper skill file (v1.1) extends this for constitutional-era journalism (Tanin, Peyâm). Visual capture uses V3-S-Minimal and V3-S-Newspaper protocols. The regularity of typeset characters makes printed Nesih the natural starting point for pipeline development.
+**Initiative status: Active processing — primary corpus.** Printed Nesih is the most extensively developed area of the initiative's work. The base V3-T skill file was developed specifically for the Takvîm-i Vekâyi (1831 - 1839), with issues 1, 181 and 185 partially processed. The V3-T-Newspaper skill file (v1.1) extends this for constitutional-era journalism (Tanin, Peyâm). Visual capture uses V3-S-Minimal and V3-S-Newspaper protocols. The regularity of typeset characters makes printed Nesih the natural starting point for pipeline development.
 
 **Skill files:**
 - V3-S-Minimal — visual capture (draft, in use)
