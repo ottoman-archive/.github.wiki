@@ -287,8 +287,8 @@ Each skill file inherits the core V3-T transliteration conventions, three-layer 
 - [By document type](By-document-type) — Classification by physical form and production method
 - [By script type](By-script-type) — Classification by writing system and calligraphic style
 - [Document reconnaissance](Document-reconnaissance) — The S0-Triage protocol for preliminary assessment
-- [Semantic Processing](Semantic-Processing) — Stage 2 processing protocols where genre-specific handling occurs
-- [Demonstration Skill Files](Demonstration-Skill-Files) — Published protocol examples
+- [Semantic processing](Semantic-Processing) — Stage 2 processing protocols where genre-specific handling occurs
+- [Demonstration skill files](Demonstration-Skill-Files) — Published protocol examples
 
 ---
 
