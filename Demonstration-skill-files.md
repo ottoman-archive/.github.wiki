@@ -1,6 +1,19 @@
- Opening the Ottoman Archive — Demonstration Skill Files
+# Metadata
+Author: Claude Opus 4.5 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Wednesday, February 4th 2026 | Wiki entry modified: Sunday, February 8th 2026
 
-Three skill files from the **Opening the Ottoman Archive** Ottoman Turkish HTR (handwritten text recognition) project, demonstrating a two-stage pipeline for transcribing Ottoman Turkish documents using large language models (LLMs).
+Version: v1.1
+
+Version history:
+- v1.0 (4 February 2026): Initial draft.
+- v1.1 (8 February 2026): Rewrite of S0-Triage v1.0 text
+
+Validation: This wiki entry requires review by Colin Greenstreet
+
+---
+
+# Opening the Ottoman Archive — Demonstration Skill Files
+
+Three skill files from the **Opening the Ottoman Archive** Ottoman Turkish HTR (handwritten text recognition) project, demonstrating a two-stage pipeline for transcribing Ottoman Turkish documents and optional preparatory document reconaissance, using large language models (LLMs).
 
 ## Core Pipeline
 
@@ -10,7 +23,7 @@ Three skill files from the **Opening the Ottoman Archive** Ottoman Turkish HTR (
 
 ## Optional Preparatory Step
 
-3. **S0-V1-LayoutAnalysis** — Document layout diagnosis. Detects and classifies distinct regions of a document image. Results inform which variant of the V3-S and V3-T files to use or how to adapt them.
+3. **S0-Triage v1.0** — [Document reconnaissance](Document-reconnaissance) protocol for use with Claude. Classifies a document through visual inspection alone — without reading its content — by document type, genre, and script type. Results inform which variant of the V3-S and V3-T files to use or how to adapt them.
 
 ## Other Skill Files
 
@@ -21,3 +34,7 @@ For research purposes, skill files under development can be requested by contact
 ## Project
 
 Part of the [Opening the Ottoman Archive](https://github.com/ottoman-archive) initiative. For methodology and documentation, see the [project wiki](https://github.com/ottoman-archive/.github/wiki).
+
+---
+
+*Last updated: 8 February 2026 · v1.1*
