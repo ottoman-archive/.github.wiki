@@ -1,13 +1,17 @@
-# Metadata
+<details>
+<summary><strong>Metadata</strong></summary>
+
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
 Version: v1.1
 
 Version history:
 - v1.0 (8 February 2026): Initial draft.
-- v1.1 (8 February 2026): Updated triage protocol designation from V3-Triage to S0-Triage throughout. Updated metadata format.
+- v1.1 (8 February 2026): Updated triage protocol designation from V3-Triage to S0-Triage throughout; added collapsing metadata feature.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
+
+</details>
 
 ---
 
