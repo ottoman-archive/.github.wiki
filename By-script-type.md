@@ -226,7 +226,7 @@ The printed/handwritten divide is the most consequential distinction for HTR per
 
 Script identification occurs at two points in the initiative's workflow:
 
-**V3-Triage (Document Reconnaissance):** The [triage protocol](Document-reconnaissance) identifies script type through visual inspection alone, without reading content. This assessment guides skill file selection. The V3-Triage script classification table includes all seven Perso-Arabic scripts listed above plus printed typeface variants.
+**S0-Triage (Document Reconnaissance):** The [triage protocol](Document-reconnaissance) identifies script type through visual inspection alone, without reading content. This assessment guides skill file selection. The S0-Triage script classification table includes all seven Perso-Arabic scripts listed above plus printed typeface variants.
 
 **Stage 2 (Semantic Processing):** Script type informs but does not rigidly determine which V3-T variant to apply. The critical factor is **period and genre** rather than script alone: a 17th-century Nesih manuscript requires V3-T-C17, not the same V3-T used for 19th-century printed Nesih. The [By genre](By-genre) page documents how genre maps to skill files.
 
