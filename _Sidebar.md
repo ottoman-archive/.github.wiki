@@ -8,6 +8,9 @@
 
 **[Ottoman language projects](Ottoman-Language-Projects)**
 
+**[HTR/OCR landscape](HTR-OCR-landscape)**
+
+
 ---
 
 <details open>
