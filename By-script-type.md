@@ -1,5 +1,7 @@
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project and Claude Tech Stuff Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
+Version: v1.2
+
 Validation: This wiki entry requires validation by Otoman Turkish scholars
 
 #  By Script Type
