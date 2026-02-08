@@ -236,10 +236,10 @@ Script identification occurs at two points in the initiative's workflow:
 
 - [By document type](By-document-type) — Classification by physical form and production method
 - [By genre](By-genre) — Classification by content type
-- [Document reconnaissance](Document-reconnaissance) — The V3-Triage protocol for preliminary assessment
-- [Visual Capture](Visual-Capture) — Stage 1 protocols where script handling is most critical
-- [Semantic Processing](Semantic-Processing) — Stage 2 protocols for transliteration and translation
-- [Demonstration Skill Files](Demonstration-Skill-Files) — Published protocol examples
+- [Document reconnaissance](Document-reconnaissance) — The S0-Triage protocol for preliminary assessment
+- [Visual capture](Visual-Capture) — Stage 1 protocols where script handling is most critical
+- [Semantic processing](Semantic-Processing) — Stage 2 protocols for transliteration and translation
+- [Demonstration skill files](Demonstration-Skill-Files) — Published protocol examples
 
 ---
 
