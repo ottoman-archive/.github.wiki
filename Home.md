@@ -1,10 +1,24 @@
-Welcome to the ottoman-archive wiki!
+# Welcome to the ottoman-archive wiki
 
-This wiki describes skills markdown files for Ottoman Turkish, which we are developing in collaboration with Ottoman history and language experts. All skills files are in [markdown format](https://en.wikipedia.org/wiki/Markdown). Different skills files are being developed for visual capture of perso-arabic script (the transcription) and for semantic processing of that transcription (transliteration, translation, Named Entity Recogntion, and contextualised summarisation).
+**This wiki documents the **Opening the Ottoman Archive** initiative — a collaborative effort to develop, test, and validate large language model powered methods for processing historical documents from the late Ottoman Empire and its successor states.** 
 
-We are developing a range of skills files to cover diverse Ottoman Turkish scripts, document types and genres, and are being developed for the Commons.
+The initiative is working with Ottoman Turkish and other Ottoman-language scholars to co-develop reusable skill files and to explore how they can be successfully integrated into historical research habits and workflows to assist high-quality academic scholarship.
 
-Contact me directly [colin.greenstreet@gmail.com] for a copy of a skill file or files you are interested in. I would be delighted to explore with you your manuscript (or printed) use case and to help you redesign the skill file tailored to your own research purposes. 
+The initiative spans [six language projects](Ottoman-language-projects) — Ottoman Turkish, Albanian, Modern Turkish, Bulgarian, Greek, and Armenian — reflecting the multilingual reality of the Ottoman Empire. The immediate focus for the next six months is on **Ottoman Turkish**, which is the most extensively developed project and the subject of this wiki.
 
-**What excites me is to see other researchers use and further develop my ideas and to produce innovative research for the Commons.**
+The core methodology uses a two-stage pipeline separating visual capture from semantic processing, with skill files encoding instructions for different document types, genres, scripts, and periods. All skill files are in **markdown format** and are being developed for the Commons.
+
+Start with the [Project introduction](Project-introduction) for the methodology, or browse by topic:
+
+**Typology** — how we classify documents:
+- [By document type](By-document-type) · [By genre](By-genre) · [By script type](By-script-type)
+
+**Pipeline** — how we process them:
+- [Document reconnaissance](Document-reconnaissance) · [Visual capture](Visual-Capture) · [Semantic processing](Semantic-Processing)
+
+See [Demonstration skill files](Demonstration-Skill-Files) for published examples.
+
+Contact me directly at **colin.greenstreet@gmail.com** for a copy of any skill file. I would be delighted to explore your manuscript or printed use case and to help redesign a skill file tailored to your own research purposes. What excites me is to see other researchers use and further develop these ideas and produce innovative research for the Commons.
+
+
 
