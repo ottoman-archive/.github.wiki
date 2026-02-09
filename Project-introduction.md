@@ -3,11 +3,12 @@
 
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.1
+Version: v1.2
 
 Version history:
 - v1.0 (8 February 2026): Initial draft.
 - v1.1 (8 February 2026): Minor edits; added collapsing metadata feature.
+- v1.2 (9 February 2026): Rewrote first two paragraphs.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
@@ -17,7 +18,9 @@ Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
 # Project introduction
 
-The **Opening the Ottoman Archive** initiative develops large language model powered methodss for processing historical documents from the late Ottoman Empire and its successor states. The work aims to make archival materials accessible to scholars who cannot read historical scripts — not by replacing specialist expertise, but by creating structured workflows that combine large language model capabilities with scholarly judgement.
+The **Opening the Ottoman Archive** initiative develops large language model based methods for machine transcription and analysis of Ottoman language documents. Our focus is on handwritten manuscripts from the C16th to early C20th in the Ottoman Empire and its successor states. 
+
+Our work seeks to make archival materials accessible to scholars who cannot read historical scripts and to broaden access for scholars who possess skills in some but not all major Ottoman languages — not by replacing specialist expertise, but by creating structured workflows that combine large language model capabilities with scholarly judgement.
 
 This wiki documents the methodologies, skill files, and processing protocols developed by the initiative. It serves as both working documentation for the project's ongoing development and a reference for scholars interested in applying or adapting these methods.
 
@@ -121,4 +124,4 @@ The initiative's distinctive contribution remains the **separation of visual cap
 
 ---
 
-*Last updated: 8 February 2026 · v1.1*
+*Last updated: 9 February 2026 · v1.2*
