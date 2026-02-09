@@ -8,7 +8,7 @@ Version: v1.2
 Version history:
 - v1.0 (8 February 2026): Initial draft.
 - v1.1 (8 February 2026): Minor edits; added collapsing metadata feature.
-- v1.2 (9 February 2026): Rewrote first two paragraphs.
+- v1.2 (9 February 2026): Rewrote first two paragraphs; emphasised distinction between progress on printed documents by conventional means, but limited success till now with handwritten documents.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
@@ -32,7 +32,7 @@ Ottoman Turkish — the administrative language of an empire spanning Southeast 
 
 The result is that vast quantities of historical material remain effectively inaccessible. Millions of pages of administrative correspondence, court records, chronicles, and personal letters sit in archives across Turkey, the Balkans, and Europe, readable only by a small community of specialists (estimated at 2,000–5,000 individuals worldwide, concentrated overwhelmingly in Turkey).
 
-Conventional OCR and HTR tools have made limited progress. Existing initiatives — including Muteferriqa (7.5 million pages of printed material), the Digital Ottoman Corpora project (Transkribus-based, 7.20% CER on printed Nesih), and Osmanlica.com (a three-stage OCR-transliteration-translation pipeline) — focus primarily on printed Nesih type. Handwritten manuscripts, which constitute the majority of the Ottoman archival record, remain largely beyond the reach of automated tools.
+Conventional OCR tools have made significant progress for printed documents. But existing initiatives — including Muteferriqa (7.5 million pages of printed material), the Digital Ottoman Corpora project (Transkribus-based, 7.20% CER on printed Nesih), and Osmanlica.com (a three-stage OCR-transliteration-translation pipeline) — focus primarily on printed Nesih type. Handwritten manuscripts, which constitute the majority of the Ottoman archival record, remain largely beyond the reach of automated tools.
 
 ---
 
