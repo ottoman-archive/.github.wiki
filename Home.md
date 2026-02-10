@@ -3,12 +3,13 @@
 
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v1.2
+Version: v1.3
 
 Version history:
 - v1.0 (8 February 2026): Initial draft.
-- v1.1 (8 February 2026): Minor edits; added collapsing metadata feature; changed contact address.
+- v1.1 (8 February 2026): Minor text edits; added collapsing metadata feature; changed contact address.
 - v1.2 (9 February 2026): Adjusted number of language projects to five from six; reordered and edited material.
+- v1.3 (10 February 2026): Minor text edits.
 
 Validation: This wiki entry has been validated by Colin Greenstreet.
 
@@ -20,7 +21,7 @@ Validation: This wiki entry has been validated by Colin Greenstreet.
 
 **This wiki documents the **Opening the Ottoman Archive** initiative — a collaborative effort to develop, test, and validate large language model based methods for machine transcription and analysis of Ottoman language documents. Our focus is on handwritten manuscripts from the C16th to early C20th in the Ottoman Empire and its successor states.** 
 
-The initiative spans [five language projects](Ottoman-language-projects) — Ottoman Turkish, Albanian, Bulgarian, Greek, and Armenian — reflecting the multilingual reality of the Ottoman Empire. The immediate focus for the next six months is on **Ottoman Turkish**, which is the most extensively developed project and the subject of this wiki.
+The initiative spans [five language projects](Ottoman-language-projects) — Ottoman Turkish, Albanian, Bulgarian, Greek, and Armenian — reflecting the multilingual reality of the Ottoman Empire. Our focus for the next six months is on **Ottoman Turkish**, which is the most extensively developed project and the subject of this wiki.
 
 The initiative is working with Ottoman Turkish and other Ottoman-language scholars to co-develop **reusable skill files** and to explore how they can be integrated into historical research workflows to assist high-quality academic scholarship.
 
@@ -40,5 +41,5 @@ Contact me directly at **colin.greenstreet@marinelives.org** for a copy of any s
 
 ---
 
-*Last updated: 9 February 2026 · v1.2*
+*Last updated: 9 February 2026 · v1.3*
 
