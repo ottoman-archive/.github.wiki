@@ -176,7 +176,7 @@ Conventional HTR tools fail entirely on Divani. The QhoD project describes manua
 
 **Initiative status: Not yet tested.** Siyakat is the most challenging Ottoman script for any form of recognition — automated or human. Even specialist readers require dedicated training in Ottoman fiscal palaeography. No existing HTR initiative has published results on Siyakat. Whether LLM-based visual capture can make any progress on Siyakat is unknown but would represent a genuinely novel contribution if achieved. This script represents the most distant frontier for HTR development.
 
-**Skill files:** None. Planned - V3-S-Siyakat, contingent on partnering with an Ottoman historian interested in Siyakat material.
+**Skill files:** Draft - V3-S-Siyakat_Draft_v0_1_03022026.md; untested: testing is contingent on partnering with an Ottoman historian interested in Siyakat material.
 
 ---
 
