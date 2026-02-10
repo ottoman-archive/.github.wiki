@@ -3,12 +3,13 @@
 
 Author: Claude Opus 4.6 in Claude Ottoman Turkish Project, prompted and edited by Colin Greenstreet | Wiki entry created: Sunday, February 8th 2026
 
-Version: v2.1
+Version: v2.2
 
 Version history:
 - v1.0 (8 February 2026): Initial draft prepared in Claude Tech Stuff project. Literature-review structure; led with external initiatives.
 - v2.0 (8 February 2026): Major restructure: repositioned to lead with initiative's own pipeline and skill files; external work cited as context; added Sülüs as display script; distinguished between existing/draft and planned skill files; updated external initiative coverage with 2025 publications.
 - v2.1 (8 February 2026): Minor additions and corrections; added collapsing metadata feature.
+- v2.2 (10 February 2026): Added comment on planned V3-S-Siyakat skill file.
 
 Validation: This wiki entry requires validation by Ottoman Turkish scholars
 
@@ -175,7 +176,7 @@ Conventional HTR tools fail entirely on Divani. The QhoD project describes manua
 
 **Initiative status: Not yet tested.** Siyakat is the most challenging Ottoman script for any form of recognition — automated or human. Even specialist readers require dedicated training in Ottoman fiscal palaeography. No existing HTR initiative has published results on Siyakat. Whether LLM-based visual capture can make any progress on Siyakat is unknown but would represent a genuinely novel contribution if achieved. This script represents the most distant frontier for HTR development.
 
-**Skill files:** None. Future development, contingent on testing results.
+**Skill files:** None. Planned - V3-S-Siyakat, contingent on partnering with an Ottoman historian interested in Siyakat material.
 
 ---
 
@@ -249,4 +250,4 @@ Script identification occurs at two points in the initiative's workflow:
 
 ---
 
-*Last updated: 8 February 2026 · v2.1*
+*Last updated: 8 February 2026 · v2.2*
